@@ -383,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/Jyotishna03/DSA_learning/tree/master/0110-balanced-binary-tree) |
 | [0200-number-of-islands](https://github.com/Jyotishna03/DSA_learning/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/Jyotishna03/DSA_learning/tree/master/0543-diameter-of-binary-tree) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jyotishna03/DSA_learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Jyotishna03/DSA_learning/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Jyotishna03/DSA_learning/tree/master/0100-same-tree) |
 | [0200-number-of-islands](https://github.com/Jyotishna03/DSA_learning/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/Jyotishna03/DSA_learning/tree/master/0301-remove-invalid-parentheses) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jyotishna03/DSA_learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Jyotishna03/DSA_learning/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Geometry
 |  |
@@ -432,4 +434,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/Jyotishna03/DSA_learning/tree/master/1833-maximum-ice-cream-bars) |
+## Graph Theory
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jyotishna03/DSA_learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jyotishna03/DSA_learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jyotishna03/DSA_learning/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
